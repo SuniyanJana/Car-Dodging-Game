@@ -4,7 +4,6 @@
   <img src="https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=c%2B%2B" alt="C++">
   <img src="https://img.shields.io/badge/Framework-SFML-green?style=for-the-badge" alt="SFML">
   <img src="https://img.shields.io/badge/Game-2D%20Arcade-orange?style=for-the-badge" alt="2D Arcade Game">
-  <img src="https://img.shields.io/badge/Sound-Disabled-red?style=for-the-badge" alt="No Sound">
 </p>
 
 <p align="center">
@@ -18,8 +17,6 @@
 **Car Dodging Game** is a 2D arcade-style driving game developed using **C++ and SFML**.
 
 Control your car, dodge incoming vehicles, survive as long as possible, and increase your score as the game becomes progressively faster.
-
-> ⚠️ The game intentionally contains **no sound effects**.
 
 ---
 
@@ -36,7 +33,6 @@ Control your car, dodge incoming vehicles, survive as long as possible, and incr
 * 🔄 Restart after game over
 * 🎨 Animated road markings
 * 🎲 Random enemy spawning
-* 🔇 No sound effects
 
 ---
 
@@ -44,9 +40,7 @@ Control your car, dodge incoming vehicles, survive as long as possible, and incr
 
 <p align="center">
 
-<!-- Replace this GIF with your own gameplay GIF -->
-
-<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="600">
+<img src="car_dodging_game.gif" width="700" alt="Car Dodging Game Gameplay">
 
 </p>
 
