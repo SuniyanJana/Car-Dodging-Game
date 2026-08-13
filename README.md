@@ -134,6 +134,3 @@ The game demonstrates several core game-development concepts:
 ## 👨‍💻 Developer
 
 **Suniyan Jana**
-
-Computer Science Engineering
-C++ • JavaScript • React • Node.js • Git/GitHub
