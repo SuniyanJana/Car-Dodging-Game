@@ -1,0 +1,18 @@
+# Visual Studio Code
+.vscode/
+
+# Build folders
+build/
+bin/
+Debug/
+Release/
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.dll
+
+# Temporary files
+*.tmp
+*.log
